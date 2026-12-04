@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:03:14+00:00",
+  "generated_at": "2026-12-04T10:43:21+00:00",
   "rule_version": "1.0",
   "signals": [
     {
@@ -48,6 +48,72 @@
       "effect_down": "평가액 감소"
     },
     {
+      "id": "usdkrw",
+      "name": "원/달러 환율",
+      "rule_version": "1.0",
+      "date": "2026-12-04",
+      "value": 1321.0,
+      "unit": "원",
+      "change": -1.6161,
+      "change_unit": "%",
+      "direction": "하락",
+      "percentile": 85.4,
+      "color": "노랑",
+      "reason": "최근 5거래일 변동 -1.62% — 지난 10년 같은 기간 움직임 중 상위 15% 크기",
+      "compared_span": "지난 10년",
+      "data_status": "정상",
+      "cadence": "daily",
+      "cadence_note": "영업일 매일",
+      "dest": "직구·해외여행",
+      "eta": "바로",
+      "effect_up": "비용 증가",
+      "effect_down": "비용 감소"
+    },
+    {
+      "id": "us_10y",
+      "name": "미국 10년물 국채금리",
+      "rule_version": "1.0",
+      "date": "2026-12-02",
+      "value": 5.07,
+      "unit": "%",
+      "change": 0.16,
+      "change_unit": "%p",
+      "direction": "상승",
+      "percentile": 85.2,
+      "color": "노랑",
+      "reason": "최근 5거래일 변동 +0.16%p — 지난 10년 같은 기간 움직임 중 상위 15% 크기",
+      "compared_span": "지난 10년",
+      "data_status": "정상",
+      "cadence": "daily",
+      "cadence_note": "미국 자료라 1~3일 늦게 반영",
+      "dest": "내 대출 금리",
+      "eta": "수개월",
+      "effect_up": "상승 압력",
+      "effect_down": "하락 여지"
+    },
+    {
+      "id": "btc",
+      "name": "비트코인",
+      "rule_version": "1.0",
+      "date": "2026-12-03",
+      "value": 52950.06,
+      "unit": "달러",
+      "change": -10.5623,
+      "change_unit": "%",
+      "direction": "하락",
+      "percentile": 84.3,
+      "color": "노랑",
+      "reason": "최근 5거래일 변동 -10.56% — 지난 10년 같은 기간 움직임 중 상위 16% 크기",
+      "compared_span": "지난 10년",
+      "data_status": "정상",
+      "cadence": "daily",
+      "cadence_note": "매일(주말 포함)",
+      "dest": "코인 계좌",
+      "eta": "바로",
+      "effect_up": "평가액 증가",
+      "effect_down": "평가액 감소"
+    },
+    {
       "id": "wti",
       "name": "WTI 원유",
       "rule_version": "1.0",
@@ -70,28 +136,6 @@
       "effect_down": "하락 여지"
     },
     {
-      "id": "us_10y",
-      "name": "미국 10년물 국채금리",
-      "rule_version": "1.0",
-      "date": "2026-12-01",
-      "value": 5.06,
-      "unit": "%",
-      "change": 0.14,
-      "change_unit": "%p",
-      "direction": "상승",
-      "percentile": 80.0,
-      "color": "노랑",
-      "reason": "최근 5거래일 변동 +0.14%p — 지난 10년 같은 기간 움직임 중 상위 20% 크기",
-      "compared_span": "지난 10년",
-      "data_status": "정상",
-      "cadence": "daily",
-      "cadence_note": "미국 자료라 1~3일 늦게 반영",
-      "dest": "내 대출 금리",
-      "eta": "수개월",
-      "effect_up": "상승 압력",
-      "effect_down": "하락 여지"
-    },
-    {
       "id": "kr_base_rate",
       "name": "한국 기준금리",
       "rule_version": "1.0",
@@ -110,28 +154,6 @@
       "eta": "수주",
       "effect_up": "이자 증가",
       "effect_down": "이자 감소"
-    },
-    {
-      "id": "usdkrw",
-      "name": "원/달러 환율",
-      "rule_version": "1.0",
-      "date": "2026-12-03",
-      "value": 1326.1,
-      "unit": "원",
-      "change": -1.3245,
-      "change_unit": "%",
-      "direction": "하락",
-      "percentile": 78.6,
-      "color": "초록",
-      "reason": "최근 5거래일 변동 -1.32% — 평소 범위의 움직임",
-      "compared_span": "지난 10년",
-      "data_status": "정상",
-      "cadence": "daily",
-      "cadence_note": "영업일 매일",
-      "dest": "직구·해외여행",
-      "eta": "바로",
-      "effect_up": "비용 증가",
-      "effect_down": "비용 감소"
     },
     {
       "id": "us_cpi",
@@ -177,28 +199,6 @@
       "eta": "바로",
       "effect_up": "부담 증가",
       "effect_down": "부담 완화"
-    },
-    {
-      "id": "btc",
-      "name": "비트코인",
-      "rule_version": "1.0",
-      "date": "2026-12-02",
-      "value": 59279.06,
-      "unit": "달러",
-      "change": -1.0955,
-      "change_unit": "%",
-      "direction": "하락",
-      "percentile": 17.5,
-      "color": "초록",
-      "reason": "최근 5거래일 변동 -1.10% — 평소 범위의 움직임",
-      "compared_span": "지난 10년",
-      "data_status": "정상",
-      "cadence": "daily",
-      "cadence_note": "매일(주말 포함)",
-      "dest": "코인 계좌",
-      "eta": "바로",
-      "effect_up": "평가액 증가",
-      "effect_down": "평가액 감소"
     },
     {
       "id": "copper",
@@ -247,7 +247,7 @@
     {
       "id": "us_policy_rate",
       "name": "미국 기준금리(상단)",
-      "fetched_at": "2026-12-03T21:03:06+00:00",
+      "fetched_at": "2026-12-04T10:43:12+00:00",
       "revisions": 0,
       "last_date": "2026-12-03",
       "status": "정상"
@@ -255,15 +255,15 @@
     {
       "id": "us_10y",
       "name": "미국 10년물 국채금리",
-      "fetched_at": "2026-12-03T21:03:06+00:00",
+      "fetched_at": "2026-12-04T10:43:12+00:00",
       "revisions": 0,
-      "last_date": "2026-12-01",
+      "last_date": "2026-12-02",
       "status": "정상"
     },
     {
       "id": "us_cpi",
       "name": "미국 소비자물가(전년비)",
-      "fetched_at": "2026-12-03T21:03:06+00:00",
+      "fetched_at": "2026-12-04T10:43:14+00:00",
       "revisions": 0,
       "last_date": "2026-10-01",
       "status": "정상"
@@ -271,7 +271,7 @@
     {
       "id": "kr_base_rate",
       "name": "한국 기준금리",
-      "fetched_at": "2026-12-03T21:03:06+00:00",
+      "fetched_at": "2026-12-04T10:43:14+00:00",
       "revisions": 0,
       "last_date": "2026-12-02",
       "status": "정상"
@@ -279,7 +279,7 @@
     {
       "id": "kr_cpi",
       "name": "한국 소비자물가(전년비)",
-      "fetched_at": "2026-12-03T21:03:08+00:00",
+      "fetched_at": "2026-12-04T10:43:15+00:00",
       "revisions": 0,
       "last_date": "2026-11-01",
       "status": "정상"
@@ -287,15 +287,15 @@
     {
       "id": "usdkrw",
       "name": "원/달러 환율",
-      "fetched_at": "2026-12-03T21:03:09+00:00",
+      "fetched_at": "2026-12-04T10:43:16+00:00",
       "revisions": 0,
-      "last_date": "2026-12-03",
+      "last_date": "2026-12-04",
       "status": "정상"
     },
     {
       "id": "kospi",
       "name": "코스피",
-      "fetched_at": "2026-12-03T21:03:10+00:00",
+      "fetched_at": "2026-12-04T10:43:18+00:00",
       "revisions": 0,
       "last_date": "2026-12-03",
       "status": "정상"
@@ -303,7 +303,7 @@
     {
       "id": "sp500",
       "name": "S&P 500",
-      "fetched_at": "2026-12-03T21:03:11+00:00",
+      "fetched_at": "2026-12-04T10:43:19+00:00",
       "revisions": 0,
       "last_date": "2026-12-02",
       "status": "정상"
@@ -311,7 +311,7 @@
     {
       "id": "wti",
       "name": "WTI 원유",
-      "fetched_at": "2026-12-03T21:03:12+00:00",
+      "fetched_at": "2026-12-04T10:43:20+00:00",
       "revisions": 0,
       "last_date": "2026-12-01",
       "status": "정상"
@@ -319,7 +319,7 @@
     {
       "id": "copper",
       "name": "구리(월평균)",
-      "fetched_at": "2026-12-03T21:03:12+00:00",
+      "fetched_at": "2026-12-04T10:43:20+00:00",
       "revisions": 0,
       "last_date": "2026-10-01",
       "status": "정상"
@@ -327,9 +327,9 @@
     {
       "id": "btc",
       "name": "비트코인",
-      "fetched_at": "2026-12-03T21:03:13+00:00",
+      "fetched_at": "2026-12-04T10:43:21+00:00",
       "revisions": 0,
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "status": "정상"
     },
     {
