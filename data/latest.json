@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:51:08+00:00",
+  "generated_at": "2026-12-18T00:50:18+00:00",
   "rule_version": "1.0",
   "signals": [
     {
@@ -48,23 +48,23 @@
       "effect_down": "평가액 감소"
     },
     {
-      "id": "us_10y",
-      "name": "미국 10년물 국채금리",
+      "id": "copper",
+      "name": "구리(월평균)",
       "rule_version": "1.0",
-      "date": "2026-12-15",
-      "value": 4.84,
-      "unit": "%",
-      "change": -0.17,
-      "change_unit": "%p",
+      "date": "2026-11-01",
+      "value": 13108.5581,
+      "unit": "달러/톤",
+      "change": -9.6458,
+      "change_unit": "%",
       "direction": "하락",
-      "percentile": 86.7,
+      "percentile": 94.9,
       "color": "노랑",
-      "reason": "최근 5거래일 변동 -0.17%p — 지난 10년 같은 기간 움직임 중 상위 13% 크기",
+      "reason": "최근 1개월 변동 -9.65% — 지난 10년 같은 기간 움직임 중 상위 5% 크기",
       "compared_span": "지난 10년",
       "data_status": "정상",
-      "cadence": "daily",
-      "cadence_note": "미국 자료라 1~3일 늦게 반영",
-      "dest": "내 대출 금리",
+      "cadence": "monthly",
+      "cadence_note": "월평균, 두세 달 늦게 반영",
+      "dest": "전기·건설 자재값",
       "eta": "수개월",
       "effect_up": "상승 압력",
       "effect_down": "하락 여지"
@@ -95,15 +95,15 @@
       "id": "kospi",
       "name": "코스피",
       "rule_version": "1.0",
-      "date": "2026-12-16",
-      "value": 5039.69,
+      "date": "2026-12-17",
+      "value": 5153.66,
       "unit": "pt",
-      "change": -4.2044,
+      "change": -3.6895,
       "change_unit": "%",
       "direction": "하락",
-      "percentile": 85.8,
+      "percentile": 82.2,
       "color": "노랑",
-      "reason": "최근 5거래일 변동 -4.20% — 지난 10년 같은 기간 움직임 중 상위 14% 크기",
+      "reason": "최근 5거래일 변동 -3.69% — 지난 10년 같은 기간 움직임 중 상위 18% 크기",
       "compared_span": "지난 10년",
       "data_status": "정상",
       "cadence": "daily",
@@ -117,7 +117,7 @@
       "id": "us_policy_rate",
       "name": "미국 기준금리(상단)",
       "rule_version": "1.0",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "value": 4.25,
       "unit": "%",
       "change": 0.25,
@@ -137,7 +137,7 @@
       "id": "kr_base_rate",
       "name": "한국 기준금리",
       "rule_version": "1.0",
-      "date": "2026-12-14",
+      "date": "2026-12-18",
       "value": 3.25,
       "unit": "%",
       "change": 0.25,
@@ -198,23 +198,23 @@
       "effect_down": "부담 완화"
     },
     {
-      "id": "copper",
-      "name": "구리(월평균)",
+      "id": "us_10y",
+      "name": "미국 10년물 국채금리",
       "rule_version": "1.0",
-      "date": "2026-10-01",
-      "value": 14507.9736,
-      "unit": "달러/톤",
-      "change": 0.2413,
-      "change_unit": "%",
-      "direction": "상승",
-      "percentile": 5.1,
+      "date": "2026-12-16",
+      "value": 4.9,
+      "unit": "%",
+      "change": -0.02,
+      "change_unit": "%p",
+      "direction": "하락",
+      "percentile": 14.6,
       "color": "초록",
-      "reason": "최근 1개월 변동 +0.24% — 평소 범위의 움직임",
+      "reason": "최근 5거래일 변동 -0.02%p — 평소 범위의 움직임",
       "compared_span": "지난 10년",
       "data_status": "정상",
-      "cadence": "monthly",
-      "cadence_note": "월평균, 두세 달 늦게 반영",
-      "dest": "전기·건설 자재값",
+      "cadence": "daily",
+      "cadence_note": "미국 자료라 1~3일 늦게 반영",
+      "dest": "내 대출 금리",
       "eta": "수개월",
       "effect_up": "상승 압력",
       "effect_down": "하락 여지"
@@ -246,23 +246,23 @@
     {
       "id": "us_policy_rate",
       "name": "미국 기준금리(상단)",
-      "fetched_at": "2026-12-17T01:51:01+00:00",
+      "fetched_at": "2026-12-18T00:50:11+00:00",
       "revisions": 0,
-      "last_date": "2026-12-16",
+      "last_date": "2026-12-17",
       "status": "정상"
     },
     {
       "id": "us_10y",
       "name": "미국 10년물 국채금리",
-      "fetched_at": "2026-12-17T01:51:02+00:00",
+      "fetched_at": "2026-12-18T00:50:12+00:00",
       "revisions": 0,
-      "last_date": "2026-12-15",
+      "last_date": "2026-12-16",
       "status": "정상"
     },
     {
       "id": "us_cpi",
       "name": "미국 소비자물가(전년비)",
-      "fetched_at": "2026-12-17T01:51:02+00:00",
+      "fetched_at": "2026-12-18T00:50:12+00:00",
       "revisions": 0,
       "last_date": "2026-11-01",
       "status": "정상"
@@ -270,15 +270,15 @@
     {
       "id": "kr_base_rate",
       "name": "한국 기준금리",
-      "fetched_at": "2026-12-17T01:51:02+00:00",
+      "fetched_at": "2026-12-18T00:50:12+00:00",
       "revisions": 0,
-      "last_date": "2026-12-14",
+      "last_date": "2026-12-18",
       "status": "정상"
     },
     {
       "id": "kr_cpi",
       "name": "한국 소비자물가(전년비)",
-      "fetched_at": "2026-12-17T01:51:03+00:00",
+      "fetched_at": "2026-12-18T00:50:13+00:00",
       "revisions": 0,
       "last_date": "2026-11-01",
       "status": "정상"
@@ -286,7 +286,7 @@
     {
       "id": "usdkrw",
       "name": "원/달러 환율",
-      "fetched_at": "2026-12-17T01:51:04+00:00",
+      "fetched_at": "2026-12-18T00:50:14+00:00",
       "revisions": 0,
       "last_date": "2026-12-17",
       "status": "정상"
@@ -294,15 +294,15 @@
     {
       "id": "kospi",
       "name": "코스피",
-      "fetched_at": "2026-12-17T01:51:05+00:00",
+      "fetched_at": "2026-12-18T00:50:15+00:00",
       "revisions": 0,
-      "last_date": "2026-12-16",
+      "last_date": "2026-12-17",
       "status": "정상"
     },
     {
       "id": "sp500",
       "name": "S&P 500",
-      "fetched_at": "2026-12-17T01:51:06+00:00",
+      "fetched_at": "2026-12-18T00:50:16+00:00",
       "revisions": 0,
       "last_date": "2026-12-16",
       "status": "정상"
@@ -310,7 +310,7 @@
     {
       "id": "wti",
       "name": "WTI 원유",
-      "fetched_at": "2026-12-17T01:51:07+00:00",
+      "fetched_at": "2026-12-18T00:50:17+00:00",
       "revisions": 0,
       "last_date": "2026-12-15",
       "status": "정상"
@@ -318,16 +318,16 @@
     {
       "id": "copper",
       "name": "구리(월평균)",
-      "fetched_at": "2026-12-17T01:51:07+00:00",
+      "fetched_at": "2026-12-18T00:50:17+00:00",
       "revisions": 0,
-      "last_date": "2026-10-01",
+      "last_date": "2026-11-01",
       "status": "정상"
     },
     {
       "id": "btc",
       "name": "비트코인",
-      "fetched_at": "2026-12-17T01:51:07+00:00",
-      "revisions": 1,
+      "fetched_at": "2026-12-18T00:50:17+00:00",
+      "revisions": 0,
       "last_date": "2026-12-16",
       "status": "정상"
     },
@@ -369,7 +369,8 @@
     "sp500-2026-11-23",
     "kospi-2026-11-25",
     "us_10y-2026-11-24",
-    "wti-2026-11-24"
+    "wti-2026-11-24",
+    "kospi-2026-11-26"
   ],
   "paid_not_used": [
     {
